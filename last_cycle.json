@@ -1,12 +1,12 @@
 {
-  "scraped": 213,
-  "india": 213,
-  "matched": 15,
-  "new": 9,
-  "sent": 9,
+  "scraped": 353,
+  "india": 353,
+  "matched": 8,
+  "new": 0,
+  "sent": 0,
   "seen_total": 309,
-  "fresh_today": 12,
+  "fresh_today": 0,
   "telegram_ok": true,
   "telegram_detail": "getMe=200 getChat=200 {\"ok\":true,\"result\":{\"id\":-1004378631673,\"title\":\"US Tax Software Testing Jobs \\",
-  "at": "2026-12-16T10:04:21.610225"
+  "at": "2026-12-16T23:11:37.696046"
 }
